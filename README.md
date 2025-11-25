@@ -3,8 +3,8 @@
 # Dashboard: Planejamento de Produção — Cervejaria (Power BI)
 
 Projeto: dashboard em Power BI para analisar produção, estoque e shelf life (SKU) — desenvolvido como exercício para portfólio.
-*Primeiro projeto em Power BI, criado como parte do processo de aprendizado em análise de dados. *
-
+**Primeiro projeto em Power BI, criado como parte do processo de aprendizado em análise de dados. 
+**
 ---
 
 ## Arquivos do repositório
@@ -39,7 +39,7 @@ Este dashboard traz:
 
 ---
 
-## Observações e próximos passos sugeridos
+## Observações e próximos passos
 
 - Adicionar formatação condicional com cores no estoque.
 - Ordenar Shelf Life por prioridade
