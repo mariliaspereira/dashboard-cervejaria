@@ -1,0 +1,7 @@
+{
+  "name": "Cervejaria Maré",
+  "dataColors": ["#0E4D3A","#1C7A4C","#79C267","#F2C94C","#F2994A","#E57373"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2A37",
+  "tableAccent": "#1C7A4C"
+}
